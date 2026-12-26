@@ -1,0 +1,73 @@
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+llama 53346005fb0ef11d3b6a83b12c895cca40156b6c cap 8192 dim 14336 time 1798120550.1917324
+shard 1 docs 1 tokens 8192 time 1798120555.5313447
+shard 1 docs 500 tokens 1740466 time 1798120985.0190926
+shard 1 docs 1003 tokens 2456035 time 1798121159.9905295
+shard 1 docs 1502 tokens 2917429 time 1798121272.085424
+shard 1 docs 2012 tokens 3253807 time 1798121351.2740784
+shard 1 docs 2510 tokens 3498436 time 1798121408.3620467
+shard 1 docs 3009 tokens 3689435 time 1798121454.2495525
+shard 1 docs 3520 tokens 3841120 time 1798121490.6579466
+shard 1 docs 4018 tokens 3952946 time 1798121517.5046802
+shard 1 docs 4544 tokens 4040555 time 1798121538.2654028
+shard 1 docs 5068 tokens 4104402 time 1798121553.619911
+shard 1 docs 5514 tokens 4144086 time 1798121563.1301837
+shard 1 docs 6120 tokens 4180341 time 1798121568.3182344
+done {'model': 'NousResearch/Meta-Llama-3-8B-Instruct', 'revision': '53346005fb0ef11d3b6a83b12c895cca40156b6c', 'shard': 1, 'docs': 6250, 'tokens': 4184161, 'sha256': 'f94bc7949151bf07c2d4ecc8cdd49baef3a8d0141f8577224b75f973d8cbc714', 'input': '580891317bbea17d3105e070b3d84a831aabc0e2f8c9a60a0dd3229db235af55', 'end': 1798121581.8086}
+shard 5 docs 1 tokens 8192 time 1798121585.6484227
+shard 5 docs 501 tokens 1879638 time 1798121806.0443597
+shard 5 docs 1002 tokens 2585608 time 1798121887.7172608
+shard 5 docs 1501 tokens 3040333 time 1798121939.8596058
+shard 5 docs 2009 tokens 3376696 time 1798121978.3452406
+shard 5 docs 2512 tokens 3630117 time 1798122007.0074272
+shard 5 docs 3022 tokens 3828869 time 1798122029.6090758
+shard 5 docs 3527 tokens 3980364 time 1798122046.877214
+shard 5 docs 4018 tokens 4092225 time 1798122059.460848
+shard 5 docs 4538 tokens 4179844 time 1798122069.5131392
+shard 5 docs 5063 tokens 4243714 time 1798122076.7726378
+shard 5 docs 5604 tokens 4291237 time 1798122082.2466009
+shard 5 docs 6099 tokens 4319413 time 1798122085.5224981
+done {'model': 'NousResearch/Meta-Llama-3-8B-Instruct', 'revision': '53346005fb0ef11d3b6a83b12c895cca40156b6c', 'shard': 5, 'docs': 6250, 'tokens': 4324271, 'sha256': 'f55c826a842d945bfed07746e560e0ae75fcdb753cec8f769a31aabd3a427c2b', 'input': '580891317bbea17d3105e070b3d84a831aabc0e2f8c9a60a0dd3229db235af55', 'end': 1798122099.1013467}
+shard 7 docs 1 tokens 8192 time 1798122102.9706821
+shard 7 docs 500 tokens 1792051 time 1798122463.9315727
+shard 7 docs 1006 tokens 2477173 time 1798122623.6815836
+shard 7 docs 1500 tokens 2917062 time 1798122728.0663755
+shard 7 docs 2009 tokens 3252740 time 1798122805.4974759
+shard 7 docs 2516 tokens 3505379 time 1798122864.342673
+shard 7 docs 3021 tokens 3697127 time 1798122910.9643142
+shard 7 docs 3513 tokens 3840629 time 1798122943.6608808
+shard 7 docs 4005 tokens 3952317 time 1798122969.2239783
+shard 7 docs 4523 tokens 4040061 time 1798122989.5106258
+shard 7 docs 5046 tokens 4103712 time 1798123003.5823002
+shard 7 docs 5597 tokens 4151369 time 1798123015.0787795
+shard 7 docs 6092 tokens 4179602 time 1798123021.963062
+done {'model': 'NousResearch/Meta-Llama-3-8B-Instruct', 'revision': '53346005fb0ef11d3b6a83b12c895cca40156b6c', 'shard': 7, 'docs': 6250, 'tokens': 4184696, 'sha256': 'c7e74f5235d12ab07f9bf29c019984b3cba0e31fdab25ed3435b65b673464b64', 'input': '580891317bbea17d3105e070b3d84a831aabc0e2f8c9a60a0dd3229db235af55', 'end': 1798123037.1477034}
+shard 11 docs 1 tokens 8192 time 1798123042.4013157
+shard 11 docs 500 tokens 1853510 time 1798123483.7099488
+shard 11 docs 1006 tokens 2577791 time 1798123654.5010102
+shard 11 docs 1507 tokens 3040028 time 1798123759.2513704
+shard 11 docs 2006 tokens 3375631 time 1798123836.963895
+shard 11 docs 2506 tokens 3628847 time 1798123895.4492044
+shard 11 docs 3009 tokens 3827373 time 1798123941.7272627
+shard 11 docs 3517 tokens 3978998 time 1798123976.78093
+shard 11 docs 4005 tokens 4090896 time 1798124001.903386
+shard 11 docs 4521 tokens 4178925 time 1798124023.063532
+shard 11 docs 5029 tokens 4242682 time 1798124038.5764134
+shard 11 docs 5568 tokens 4290223 time 1798124050.0710769
+shard 11 docs 6058 tokens 4319711 time 1798124056.634224
+done {'model': 'NousResearch/Meta-Llama-3-8B-Instruct', 'revision': '53346005fb0ef11d3b6a83b12c895cca40156b6c', 'shard': 11, 'docs': 6250, 'tokens': 4326610, 'sha256': '9eead6ec06b86b454317e82d90b0d4ae90e0134fafa9f99f0c6a049d0ad3f7de', 'input': '580891317bbea17d3105e070b3d84a831aabc0e2f8c9a60a0dd3229db235af55', 'end': 1798124070.2456074}
+shard 15 docs 1 tokens 8192 time 1798124075.3251922
+shard 15 docs 501 tokens 1861414 time 1798124521.1543634
+shard 15 docs 1004 tokens 2563419 time 1798124687.128308
+shard 15 docs 1501 tokens 3015155 time 1798124794.5764058
+shard 15 docs 2005 tokens 3351634 time 1798124871.7731445
+shard 15 docs 2506 tokens 3605579 time 1798124930.3065498
+shard 15 docs 3011 tokens 3804228 time 1798124978.0749059
+shard 15 docs 3512 tokens 3955682 time 1798125011.675465
+shard 15 docs 4035 tokens 4075610 time 1798125040.381873
+shard 15 docs 4502 tokens 4155549 time 1798125058.7122145
+shard 15 docs 5017 tokens 4219310 time 1798125073.4107156
+shard 15 docs 5558 tokens 4266823 time 1798125084.8889465
+shard 15 docs 6051 tokens 4295947 time 1798125092.048377
+done {'model': 'NousResearch/Meta-Llama-3-8B-Instruct', 'revision': '53346005fb0ef11d3b6a83b12c895cca40156b6c', 'shard': 15, 'docs': 6250, 'tokens': 4303181, 'sha256': 'f810efe01d746985be592793a70846117f07135a6eb15abfc8abd539fdaa90ee', 'input': '580891317bbea17d3105e070b3d84a831aabc0e2f8c9a60a0dd3229db235af55', 'end': 1798125105.9928195}

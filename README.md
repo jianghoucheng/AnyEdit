@@ -52,6 +52,15 @@ This command runs an evaluation script for the Anyedit algorithm using the Llama
 
     python -m experiments.summarize_uns --file_path=output/...
 
+## Figure Data, Runner Scripts, and Preparation Logs
+
+Additional experiment utilities and preparation logs are included in this repository:
+- `figures/` and `logs/fig3_anyedit_real_200.npz`: data and plotting scripts for Figure 3 (`figures/plot_fig3_original_style.py`, `figures/export_fig3.py`).
+- `logs/moments/` and `logs/projection/`: moment-matrix and projector preparation logs.
+- `runner/` and `summarize_rouge.py`: batch runner scripts and ROUGE recall summarization utility.
+
+See [`logs/README.md`](logs/README.md) for detailed usage instructions.
+
 ## Acknowledgment
 Our code is based on  [``MEMIT``](https://github.com/kmeng01/memit.git) and  [``UnKE``](https://github.com/TrustedLLM/UnKE.git).
 

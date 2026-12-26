@@ -1,0 +1,45 @@
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+qwen a09a35458c702b33eeacc393d103063234e8bc28 cap 4096 dim 18944 time 1798121984.545317
+shard 5 docs 2 tokens 8192 time 1798121989.6857321
+shard 5 docs 501 tokens 1584395 time 1798122368.1444502
+shard 5 docs 1000 tokens 2322379 time 1798122631.6088612
+shard 5 docs 1508 tokens 2809598 time 1798122806.572565
+shard 5 docs 2000 tokens 3153549 time 1798122930.1514878
+shard 5 docs 2502 tokens 3421887 time 1798123026.2336347
+shard 5 docs 3001 tokens 3628560 time 1798123100.8948793
+shard 5 docs 3527 tokens 3796087 time 1798123159.7668517
+shard 5 docs 4025 tokens 3915908 time 1798123202.9964793
+shard 5 docs 4519 tokens 4004068 time 1798123234.2712002
+shard 5 docs 5007 tokens 4068046 time 1798123257.275757
+shard 5 docs 5595 tokens 4123500 time 1798123276.7468596
+shard 5 docs 6076 tokens 4152316 time 1798123286.9298823
+done {'model': 'Qwen/Qwen2.5-7B-Instruct', 'revision': 'a09a35458c702b33eeacc393d103063234e8bc28', 'shard': 5, 'docs': 6250, 'tokens': 4158153, 'sha256': '5f1312ce0405f5ec4fe751d2828737840bf85f984f4f676c28fc6d3eff72d83c', 'input': '580891317bbea17d3105e070b3d84a831aabc0e2f8c9a60a0dd3229db235af55', 'end': 1798123311.2503312}
+shard 9 docs 2 tokens 8192 time 1798123316.9718237
+shard 9 docs 500 tokens 1554805 time 1798123869.705285
+shard 9 docs 1005 tokens 2292205 time 1798124135.532781
+shard 9 docs 1501 tokens 2762809 time 1798124302.2984815
+shard 9 docs 2002 tokens 3106156 time 1798124423.9590766
+shard 9 docs 2503 tokens 3366910 time 1798124517.6721795
+shard 9 docs 3021 tokens 3573940 time 1798124592.3174257
+shard 9 docs 3509 tokens 3725672 time 1798124646.60425
+shard 9 docs 4005 tokens 3846121 time 1798124689.4314098
+shard 9 docs 4538 tokens 3941733 time 1798124722.9196572
+shard 9 docs 5033 tokens 4005301 time 1798124745.703362
+shard 9 docs 5539 tokens 4052814 time 1798124762.2820523
+shard 9 docs 6009 tokens 4082715 time 1798124773.9317002
+done {'model': 'Qwen/Qwen2.5-7B-Instruct', 'revision': 'a09a35458c702b33eeacc393d103063234e8bc28', 'shard': 9, 'docs': 6250, 'tokens': 4092014, 'sha256': '7a320af380fc6fdbd751043e7d01b0e8e01737bcf3568830e957cc5df43fe545', 'input': '580891317bbea17d3105e070b3d84a831aabc0e2f8c9a60a0dd3229db235af55', 'end': 1798124798.7937145}
+shard 13 docs 2 tokens 8192 time 1798124805.3150022
+shard 13 docs 500 tokens 1574785 time 1798125368.0433955
+shard 13 docs 1005 tokens 2327079 time 1798125639.3541417
+shard 13 docs 1509 tokens 2811457 time 1798125811.3802557
+shard 13 docs 2000 tokens 3155523 time 1798125933.6986697
+shard 13 docs 2515 tokens 3431912 time 1798126032.7134368
+shard 13 docs 3021 tokens 3638508 time 1798126105.9405978
+shard 13 docs 3505 tokens 3790397 time 1798126160.724803
+shard 13 docs 4010 tokens 3910154 time 1798126202.8278785
+shard 13 docs 4510 tokens 3998083 time 1798126233.7989414
+shard 13 docs 5006 tokens 4061959 time 1798126257.3136873
+shard 13 docs 5506 tokens 4109804 time 1798126274.5964046
+shard 13 docs 6095 tokens 4146242 time 1798126287.361662
+done {'model': 'Qwen/Qwen2.5-7B-Instruct', 'revision': 'a09a35458c702b33eeacc393d103063234e8bc28', 'shard': 13, 'docs': 6250, 'tokens': 4151333, 'sha256': 'afb42fdda434e87f5efe61899a6b0fbb81376b82d026456098603530e3a9fe30', 'input': '580891317bbea17d3105e070b3d84a831aabc0e2f8c9a60a0dd3229db235af55', 'end': 1798126310.729989}

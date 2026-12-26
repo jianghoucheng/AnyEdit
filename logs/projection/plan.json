@@ -1,0 +1,80 @@
+{
+  "script": "fb87e280f1e872f671b16a89e08f63c06118b6a1160c0adabb5fb735f5d56672",
+  "entry": "56b1cc56d35e204c8c315df5de42f0ffe953396ba1ec4ff9743bd0ea8adcea14",
+  "moments": {
+    "llama-4": "772feda1c1ecb20758d4c96d71f121fc410c78f9b0d9a1d1265b96e98c5eff18",
+    "llama-5": "4e7eeaa42c0897772df74367644d47cc1a32a42706146b25e472ee8b3072f704",
+    "llama-6": "ea1b97a2d20c1b6684b65e13553f5a5b0ccb87d4c77ef733670dbea961b09474",
+    "llama-7": "9ca18c025e0e850c9dfb4055d068a1722818c9422610827a4519a9891ea07561",
+    "llama-8": "e81292af9fd94d9d0266d79bd58da428d424a886f8c685140fb4ca901e6c9fbe",
+    "qwen-4": "1eeb6c54ae611d5ba1b75a91374e4bf14aebb5d926be2990f8f9b9980d099bc1",
+    "qwen-5": "e4bc2ff22802c0b9b46c61b9a05520cfa3d6d6db8f7da9767e0ea6932b650dc4",
+    "qwen-6": "b20275c4ac16fa0b1ad13071493efedab80ffe4e1517bb0177133e03874c11c4",
+    "qwen-7": "7b05ad4e1dddb62ef7c1c1bd70b89cd000fb685f6173c57f0687a817b4242a23",
+    "qwen-8": "f6235197a492380d4a6b16724ba5789ec070cc5a457e63e1a0b6c7724be32cee"
+  },
+  "parameters": {
+    "llama": {
+      "model_name": "Llama3-8B-Instruct",
+      "layers": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "clamp_norm_factor": 4,
+      "layer_selection": "all",
+      "fact_token": "subject_last",
+      "v_num_grad_steps": 25,
+      "v_lr": 0.5,
+      "v_loss_layer": 31,
+      "v_weight_decay": 0.001,
+      "kl_factor": 0.0625,
+      "mom2_adjustment": true,
+      "mom2_update_weight": 15000,
+      "rewrite_module_tmp": "model.layers.{}.mlp.down_proj",
+      "layer_module_tmp": "model.layers.{}",
+      "mlp_module_tmp": "model.layers.{}.mlp",
+      "attn_module_tmp": "model.layers.{}.self_attn",
+      "ln_f_module": "model.norm",
+      "lm_head_module": "lm_head",
+      "mom2_dataset": "wikipedia",
+      "mom2_n_samples": 100000,
+      "mom2_dtype": "float32",
+      "nullspace_threshold": 0.02,
+      "L2": 10
+    },
+    "qwen": {
+      "model_name": "Qwen2.5-7B-Instruct",
+      "layers": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "clamp_norm_factor": 4,
+      "layer_selection": "all",
+      "fact_token": "last",
+      "v_num_grad_steps": 25,
+      "v_lr": 0.5,
+      "v_loss_layer": 27,
+      "v_weight_decay": 0.001,
+      "kl_factor": 0.0625,
+      "mom2_adjustment": true,
+      "mom2_update_weight": 15000,
+      "rewrite_module_tmp": "model.layers.{}.mlp.down_proj",
+      "layer_module_tmp": "model.layers.{}",
+      "mlp_module_tmp": "model.layers.{}.mlp",
+      "attn_module_tmp": "model.layers.{}.self_attn",
+      "ln_f_module": "model.norm",
+      "lm_head_module": "lm_head",
+      "mom2_dataset": "wikipedia",
+      "mom2_n_samples": 100000,
+      "mom2_dtype": "float32",
+      "nullspace_threshold": 0.02,
+      "L2": 10
+    }
+  }
+}

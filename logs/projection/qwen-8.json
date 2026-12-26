@@ -1,0 +1,8 @@
+{
+  "group": "qwen-8",
+  "rank": 12993,
+  "dimension": 18944,
+  "relative_projection_error": 5.226835128269158e-06,
+  "sha256": "4d657b8a02364a22a7c3ec8e941b038936486c284babb5227cfb118640bec315",
+  "end": 1798175289.4813495
+}

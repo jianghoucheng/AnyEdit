@@ -1,0 +1,8 @@
+{
+  "group": "llama-5",
+  "rank": 14315,
+  "dimension": 14336,
+  "relative_projection_error": 4.707430889538955e-06,
+  "sha256": "c7e5af27c279f3596ffca108d59e8b50ec19c0dec4f49243e71198981dee8300",
+  "end": 1798174794.967048
+}

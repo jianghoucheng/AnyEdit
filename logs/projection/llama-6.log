@@ -1,0 +1,5 @@
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+start llama-6 1798174555.2193675 2.11.0+cu129 torch.Size([14336, 14336]) ea1b97a2d20c1b6684b65e13553f5a5b0ccb87d4c77ef733670dbea961b09474
+14306
+PASS {'group': 'llama-6', 'rank': 14306, 'dimension': 14336, 'relative_projection_error': 4.697882104665041e-06, 'sha256': 'd617cf904c316a62c02812833abf1fbeba71956051b1b6ffeb3495f6980ad260', 'end': 1798174805.5343118}
